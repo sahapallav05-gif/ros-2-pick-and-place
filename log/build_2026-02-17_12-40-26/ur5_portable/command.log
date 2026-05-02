@@ -1,0 +1,4 @@
+Invoking command in '/home/robotics/ur5/build/ur5_portable': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robotics/ur5/build/ur5_portable -- -j20 -l20
+Invoked command in '/home/robotics/ur5/build/ur5_portable' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robotics/ur5/build/ur5_portable -- -j20 -l20
+Invoking command in '/home/robotics/ur5/build/ur5_portable': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robotics/ur5/build/ur5_portable
+Invoked command in '/home/robotics/ur5/build/ur5_portable' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robotics/ur5/build/ur5_portable

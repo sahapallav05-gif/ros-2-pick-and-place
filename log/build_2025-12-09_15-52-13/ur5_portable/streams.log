@@ -1,0 +1,61 @@
+[0.005s] Invoking command in '/home/robotics/ur5/build/ur5_portable': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robotics/ur5/install/ur5_portable:/home/robotics/ros2_ws/install/box_bot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robotics/ur5/src/ur5_portable -DCMAKE_INSTALL_PREFIX=/home/robotics/ur5/install/ur5_portable
+[0.215s] -- The C compiler identification is GNU 13.3.0
+[0.411s] -- The CXX compiler identification is GNU 13.3.0
+[0.460s] -- Detecting C compiler ABI info
+[0.700s] -- Detecting C compiler ABI info - done
+[0.727s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.728s] -- Detecting C compile features
+[0.730s] -- Detecting C compile features - done
+[0.758s] -- Detecting CXX compiler ABI info
+[1.024s] -- Detecting CXX compiler ABI info - done
+[1.052s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.052s] -- Detecting CXX compile features
+[1.054s] -- Detecting CXX compile features - done
+[1.068s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.499s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.907s] -- Configuring done (1.9s)
+[1.909s] -- Generating done (0.0s)
+[1.911s] -- Build files have been written to: /home/robotics/ur5/build/ur5_portable
+[1.922s] Invoked command in '/home/robotics/ur5/build/ur5_portable' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robotics/ur5/install/ur5_portable:/home/robotics/ros2_ws/install/box_bot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robotics/ur5/src/ur5_portable -DCMAKE_INSTALL_PREFIX=/home/robotics/ur5/install/ur5_portable
+[1.927s] Invoking command in '/home/robotics/ur5/build/ur5_portable': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robotics/ur5/install/ur5_portable:/home/robotics/ros2_ws/install/box_bot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robotics/ur5/build/ur5_portable -- -j20 -l20
+[2.034s] Invoked command in '/home/robotics/ur5/build/ur5_portable' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robotics/ur5/install/ur5_portable:/home/robotics/ros2_ws/install/box_bot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robotics/ur5/build/ur5_portable -- -j20 -l20
+[2.060s] Invoking command in '/home/robotics/ur5/build/ur5_portable': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robotics/ur5/install/ur5_portable:/home/robotics/ros2_ws/install/box_bot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robotics/ur5/build/ur5_portable
+[2.080s] -- Install configuration: ""
+[2.081s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/urdf
+[2.081s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/urdf/ur_macro.xacro
+[2.081s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/urdf/inc
+[2.081s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/urdf/inc/ur_common.xacro
+[2.082s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/urdf/ur5_local.xacro
+[2.082s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes
+[2.082s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/collision
+[2.082s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/collision/base.stl
+[2.082s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/collision/wrist1.stl
+[2.082s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/collision/wrist2.stl
+[2.083s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/collision/shoulder.stl
+[2.083s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/collision/forearm.stl
+[2.083s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/collision/wrist3.stl
+[2.083s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/collision/upperarm.stl
+[2.083s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/visual
+[2.083s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/visual/forearm.dae
+[2.085s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/visual/wrist2.dae
+[2.087s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/visual/shoulder.dae
+[2.089s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/visual/base.dae
+[2.089s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/visual/upperarm.dae
+[2.092s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/visual/wrist1.dae
+[2.094s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/meshes/visual/wrist3.dae
+[2.095s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ament_index/resource_index/package_run_dependencies/ur5_portable
+[2.095s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ament_index/resource_index/parent_prefix_path/ur5_portable
+[2.095s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/environment/ament_prefix_path.sh
+[2.095s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/environment/ament_prefix_path.dsv
+[2.096s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/environment/path.sh
+[2.096s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/environment/path.dsv
+[2.096s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/local_setup.bash
+[2.096s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/local_setup.sh
+[2.096s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/local_setup.zsh
+[2.097s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/local_setup.dsv
+[2.097s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/package.dsv
+[2.097s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ament_index/resource_index/packages/ur5_portable
+[2.097s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/cmake/ur5_portableConfig.cmake
+[2.097s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/cmake/ur5_portableConfig-version.cmake
+[2.098s] -- Installing: /home/robotics/ur5/install/ur5_portable/share/ur5_portable/package.xml
+[2.101s] Invoked command in '/home/robotics/ur5/build/ur5_portable' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robotics/ur5/install/ur5_portable:/home/robotics/ros2_ws/install/box_bot:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robotics/ur5/build/ur5_portable
